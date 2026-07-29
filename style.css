@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient( 135deg ,#FFD93D 100% , Gray 0%);
+}
+
+.pet-select img {
+  width: 100px;
+  margin: 20px;
+  cursor: pointer;
+  border: 2px solid #8E326C;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.pet-select img:hover {
+  border-color: #21AC7A;
+}
+
+.game-container {
+  margin-top: 40px;
+}
+
+.pet-display img {
+  width: 150px;
+  transition: transform 0.2s;
+}
+
+#balloons {
+  position: relative;
+  height: 200px;
+  margin-top: 20px;
+}
+
+.balloon {
+  position: absolute;
+  width: 50px;
+  height: 60px;
+  background-color: #ff69b4;
+  border-radius: 50%;
+  cursor: pointer;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.progress-report {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #333;
+}
+h2{
+  color: #5A4254;
+  font-size : 70px;
+}
+.pet-image{
+  position: relative;
+}
+.pet-image{
+  content: url(/Screenshot_20260227_162307_Google.jpg);
+}
+.flex-containers {
+  color: darkseagreen;
+  border color: #C820C7;
+}
+.login-container {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+body {
+  font-family: 'Comic Sans MS', 'Comic Neue', sans-serif; /* playful font */
+  background-color: #f0f8ff; /* light, friendly blue */
+  color: #333;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #ff69b4; /* bright pink */
+  text-shadow: 2px 2px #ffccff; /* cute shadow */
+}
+
+button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 20px; /* rounded buttons */
+  padding: 20px 20px;
+  font-size: 1.2em;
+  cursor: pointer;
+  box-shadow: 3px 3px #aaa;
+}
+button:hover {
+  transform: scale(1.1); 
+
+.flex-containers{
+  color: #5A4254;
+} 
+h3 {
+  color: #428F27
+} 
+.balloon {
+  width: 50px;
+  height: 70px;
+  background-color: #ff6b6b; /* You can randomize this later */
+  border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+  position: fixed;
+  bottom: -100px; /* Start below the screen */
+  transition: transform 0.5s;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-110vh); opacity: 0; }
+}

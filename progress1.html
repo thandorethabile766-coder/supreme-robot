@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The progress of the topics covered</title>
+  <link rel="stylesheet" href ="style.css"
+</head>
+<body>
+  <h1>Topics covered so far in the maths sector</h1>
+  <h1>Chapter 1</h1>
+  <h3>Topic 1</h3>
+  <p>Addition : Story of Ana and Billy</p>
+  <a id="Topic 1" href="maths.html">The story of Ana and billy</a>
+  <p>Addition : What is Addition and helping The Hampters</p>
+  <a id="Topic 1" href="math2.html">The basics of addition and helping the hampters</a>
+  <h3>Topic 2</h3>
+  <p>Subtraction: What is Subtraction and multiple activities and examples of uses the daily life</p>
+    <li><a id="topic2" href="math3.html">Topic 2: Subtraction</a></li>
+    <button onclick ="location.href='welcome.html'">Home</button>
+    <button onclick ="location.href='mathschapter2.html'">Continue chapter 2</button>
+
+</body>
+<script>
+//JavaScript code goes here 
+window.onload = function() {
+    // Check if Topic 1 is done
+    if (localStorage.getItem("maths") === "done") {
+        document.getElementById("topic1").style.color = "green";
+        document.getElementById("topic1").innerHTML += " (Completed! ✅)";
+    }
+    
+    // Check if Topic 2 is done
+    if (localStorage.getItem("math2") === "done") {
+        document.getElementById("topic2").style.color = "green";
+        document.getElementById("topic2").innerHTML += " (Completed! ✅)";
+    }
+};
+
+</html>

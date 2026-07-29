@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subtraction : Most difficult</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Subtraction: Minus or removing</h1>!
+  <div class="lesson container">
+    <p id="lessons"> Subtraction is about the difference of more than two things. lf we had two numbers we would like to see the difference between the two of them. For example if you had 5 sweets originaly, and you ate 2, you would like to know the difference of what you had before and what you have now. ln Subtraction we take a bigger number, minus a smaller to get the difference. </p>
+  </div>
+ <button onclick="readlesson()">Listern  to lesson</button>
+  </div>
+  <h3>Golden rule : lf you don't understand repeat the lesson as many times!</h3>
+    <h3>Choose the correct answer to the expression</h3>
+  <h1> 1.10-3=</h1>
+  <button onclick="checkAnswers()">7</button>
+  <button onclick="checkAnswers()">13</button>
+  <div class="flex-containers">
+      <div class="flex-item">Hint:
+      you can use your fingers, count to 
+      10, fold 3 fingers then count the unfolded </div>
+  </div>
+
+</div>
+
+</script>
+
+  <button onclick ="location.href='progress1.html'">See topics covered and progress</button>
+  
+</body>
+<script>
+ //JavaScript code goes here 
+ function readlesson() {
+  let lesson="Subtraction  is  about the  difference of more than two things. If we have two numbers we woukd like to know the difference between them.between the two of them. For example if you had 5 sweets firstly, and you ate 2, you would like to know the difference of what you had before and what you have now. In Subtraction we take a bigger number, minus a smaller number to get the difference. Subtraction helps big companies in real life to know the differenceof their pricing with other competitors.Here is some activity to help you with substraction and some of its basics.Golden rule, if you do not understand repeat the lesson...";
+ let speech = new
+   SpeechSynthesisUtterance(lesson);
+  speech.lang = 'en-US';
+window.speechSynthesis.speak(speech);
+}
+
+function checkAnswers(selectedAnswer) {
+    let correctAnswer = 7; // 10 - 3 = 7
+    if (selectedAnswer == correctAnswer) {
+        alert("Correct. 7");
+    } else {
+        alert("Correct" + 7);
+    }
+}
+//load existing progress when page loads
+let score = localStorage.getltem('mathsScore')||0;
+let lessonsDone=JSON.parse(localStorage.getItem('lessonsDone'))||[];
+function checkSubtraction() {
+    // Get the values from the inputs
+    let n1 = parseFloat(document.getElementById('num1').value);
+    let n2 = parseFloat(document.getElementById('num2').value);
+    
+    // The "Difference" is the result of subtraction
+    let difference = n1 - n2; 
+    
+    // Display the result
+    document.getElementById('result').innerHTML = "The difference is: "  + difference;
+}
+
+</script>
+  
+
+
+</html><!-- -->

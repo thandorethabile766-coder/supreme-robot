@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next lesson</title>
+  <link rel="stylesheet" href ="style.css"
+</head>
+<body>
+  <h1>Choose the correct noun from the boxes below and fill them correctly in the spaces provided🌸</h1>
+  <div class="flex-containers">
+    <div class="flex-item">Common noun</div>
+    <div class="flex-item">Proper noun</div>
+    <div class="flex-item">Uncountable nouns</div>
+    <div class="flex-item">Countable noun</div>
+  </div>
+  <form id="quiz-form">
+    <p>Water</p>
+  <textarea name="q1" rows="2"required data-answer="Uncountable noun"></textarea>
+   <p>Mr.Peterson</p>
+  <textarea name="q2" rows"22"required data-answer="Proper noun"></textarea>
+  <p>A house</p>
+  <textarea name ="q3" rows"2"required data-answer="Common noun"></textarea>
+  <p>3 cats</p>
+  <textarea name="q4" rows="2"required data-answer="Countable noun"></textarea>
+  
+</form>
+<button onclick="checkAnswers()">Submit</button>
+<h3>Golden rule: If you got it wrong, try again untill you get it correct.</h3>
+<button onclick="location.href='topics.html'">See progress and topics covered</button>
+</body>
+<script>
+  //JavaScript code goes here 
+function checkAnswers() {
+    // Select the form
+    const form = document.getElementById('quiz-form');
+    // Get all textareas inside the form
+    const answers = form.querySelectorAll('textarea');
+    let score = 0;
+
+    answers.forEach((textarea) => {
+        const userAnswer = textarea.value.trim().toLowerCase();
+        const correctAnswer = textarea.getAttribute('data-answer');
+
+        // Check if answer matches
+        if (userAnswer === correctAnswer) {
+            textarea.style.border = "2px solid green";
+            score++;
+        } else {
+            textarea.style.border = "2px solid red";
+        }
+    });
+
+    alert("You got " + 4 + " out of " + answers.length + " correct!");
+}

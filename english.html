@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Let's Learn</title>
+  <link rel="stylesheet " href="style.css"
+</head>
+<body>
+<h1>Welcome to your lesson are you ready!</h1>
+<h3>Here is a short story</h3>
+<div class="story-container">
+  <p id="story">Benny is a bunny. He loves carrots. He goes to the garden. He sees a big carrot. He eats it</p>
+  <button onclick="readStory()">Listen to Story</button>
+  <div id="questions">
+    <p>1. What does Benny love?</p>
+    <input id="q1">
+    <p>2. Where does Benny go?</p>
+    <input id="q2">
+    <p>3. What does Benny eat?</p>
+    <input id="q3">
+    <button onclick="checkAnswers()">Submit</button>
+  </div>
+</div>
+<div id="pet-popup" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); background-color:                                                                                                      
+  <svg id="chosen-pet" width="200" height="200" viewBox="0 0 200 200">
+    <!-- pet SVG will be inserted here -->
+  </svg>
+  <h2>Congrats! Your pet is happy!</h2>
+  <button onclick="closePopup()">Continue</button>
+</div>
+
+<button onclick="location.href='english2.html'">Next Lesson</button>
+
+</body>
+<script>
+function readStory() {
+  let story = "Benny is a bunny. He loves carrots. He goes to the garden and sees a big carrot. He eats it...";
+  let speech = new SpeechSynthesisUtterance(story);
+  speech.lang = 'en-US';
+  window.speechSynthesis.speak(speech);
+}
+
+function checkAnswers() {
+  let a1 = document.getElementById('q1').value.toLowerCase();
+  let a2 = document.getElementById('q2').value.toLowerCase();
+  let a3 = document.getElementById('q3').value.toLowerCase();
+  if (a1.includes('carrot') && a2.includes('garden') && a3.includes('carrot')) {
+    alert('All correct! 🎉');
+  } else {
+    alert('Try again 😊');
+  }
+}
+// Save chosen pet in localStorage
+function choosePet(pet) {
+  localStorage.setItem('chosenPet', pet);
+}
+
+// Show popup with chosen pet
+function showPetPopup() {
+  let pet = localStorage.getItem('chosenPet');
+  let petSVG = document.getElementById('chosen-pet');
+  if (pet === 'cat1') {
+    petSVG.innerHTML = '<circle cx="100" cy="100" r="80" fill="#gray" /> <!-- cat 1 SVG -->';
+  } else if (pet === 'cat2') {
+    petSVG.innerHTML = '<circle cx="100" cy="100" r="80" fill="#pink" /> <!-- cat 2 SVG -->';
+  }
+  document.getElementById('pet-popup').style.display = 'block';
+}
+
+function closePopup() {
+  document.getElementById('pet-popup').style.display = 'none';
+}
+
+// Call showPetPopup() after a lesson
+// e.g., showPetPopup();

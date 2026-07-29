@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Its noun time!</title>
+  <link rel="stylesheet" href ="style.css"
+</head>
+<body>
+  <h1>Heres a quick lesson about nouns</h1>
+  <div class="lesson-container">
+  <p id="lesson">Nouns are naming words! Today we learn about four types of nouns which are Countable nouns ,Uncountable nouns , proper nouns and common nouns</p>
+  <button onclick="readlesson()">Listern  to lesson</button>
+  </div>
+  <h3>Golden rule : lf you don't understand repeat the lesson as many times!</h3>
+  <button onclick ="location.href='english3.html'">Next lesson</button>
+  
+</body>
+<script>
+ //JavaScript code goes here 
+ function readlesson() {
+  let lesson = "Nouns are naming words! A car can be a noun and your name is a noun. We have many types of nouns but today we are going to learn about four. Which are Countable nouns like a pair of shoes and books ,uncountable nouns sugar, water and hair , proper nouns like surnames and names of places and common nouns like cars and trees. We use nouns in our daily lives to make sentences and provide names for things...";
+ let speech = new
+   SpeechSynthesisUtterance(lesson);
+  speech.lang = 'en-US';
+window.speechSynthesis.speak(speech);
+}
+</script>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First maths lesson</title>
+<link rel="stylesheet" href="style.css"
+</head>
+<body>
+<h1>Welcome to your maths lesson🌸</h1>
+ <h3>Today we are learning about addition</h3> 
+ <div class="lesson-container">
+   <p id="lesson">Story of Anna And billy</p>
+   <button onclick="readlesson()">Read Lesson</button>
+   <h4>Choose between:</h4>
+  <button onclick ="checkAnswers(8)">8 apples</button>
+  <h2>Or</h2>
+  <button onclick="checkAnswers(6)">6 apples</button>
+  <button onclick="location.href='math2.html'">Next lesson</button>
+ </div>
+</body>
+<script>
+  function readlesson() {
+    let lesson = "Anna gave Billy 4 apples. His mother also gave him another 4 apples. How many apples does Billy have now?... ";
+    let speech = new 
+  SpeechSynthesisUtterance(lesson);
+  speech.lang = 'en-US';
+window.speechSynthesis.speak(speech);
+}
+function checkAnswers(selectedAnswer) {
+    let correctAnswer = 8; // 4 + 4 = 8
+    if (selectedAnswer == correctAnswer) {
+        alert("correct!!");// add feedback for the user
+    } else {
+        alert("try again");
+    }
+}
+
+</script>
+
+</html>

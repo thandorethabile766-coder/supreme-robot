@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lets learn!</title>
+  <link rel="stylesheet" href="style.css"
+</head>
+<body>
+  <div class="story-container">
+  <p id="story">Lily is a smart girl. She is good at math but has trouble reading. Her grandmother always helps her after school. Now she is improving.</p>
+  <button onclick="readStory()">Listen to Story</button>
+  <div id="questions">
+    <p>1.What is lily's favouret subtject</p>
+    <input id="q1">
+    <p>6l.Who helps LiLy after school</p>
+    <input id="q6">
+    <p>7.Would you have helped lily?</p>
+    <input id="q7">
+    <button onclick="checkAnswer()">Submit</button>
+    <button onclick ="location.href='testing.html'">Next lesson</button>
+</div>
+</div>
+</body>
+<script>
+//JavaScript code goes here 
+function readStory() {
+  let story = "Lily is a smart girl. Her favouret subject is maths but she has trouble reading. Her grandmother teachers her how to read after school. She is improving...";
+  let speech = new
+    SpeechSynthesisUtterance(story);
+  speech.lang = 'en-US';
+  window.speechSynthesis.speak(speech);
+}
+
+function checkAnswers() {
+  let a5 = document.getElementByld ('q5').value.toLowerCase();
+  let a6 = document.getElementByld ('q6').value.toLowerCase();
+  let a7 = document.getElementByld ('q7')
+  value.toLowerCase();
+  if  (a5.includes('math') && a6.includes('grandmother') && a7.includes('yes')) {
+    alert('All correct');
+  } else {
+    alert('Try again');
+  }
+} 
+<button onclick="celebrate()">I finished my lesson!</button>
+function createBalloons() {
+  for (let i = 0; i < 10; i++) {
+    const balloon = document.createElement('div');
+    balloon.className = 'balloon';
+    
+    // Randomize position and animation speed
+    balloon.style.left = Math.random() * 100 + 'vw';
+    balloon.style.backgroundColor = `hsl(${Math.random() * 360}, 70%, 70%)`;
+    balloon.style.animation = `floatUp ${2 + Math.random() * 3}s linear forwards`;
+    
+    document.body.appendChild(balloon);
+    
+    // Remove the balloon from DOM after animation finishes
+    setTimeout(() => balloon.remove(), 5000);
+  }
+}
+
+
+</script>
+</html>
